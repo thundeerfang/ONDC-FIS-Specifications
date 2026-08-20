@@ -1,0 +1,22 @@
+Add ONDC Fixed Deposit (ONDC:FIS:FD) protocol specification v1.0.0
+
+Introduces the complete JSON specification pack for Fixed Deposit
+distribution on ONDC Financial Services, aligned to the FIS component
+layout (attributes, flows, examples, error codes, enums, tags, docs).
+
+Scope (v1):
+- Open discovery via Gateway broadcast (search / on_search)
+- NTB and ETB booking journeys with issuer-owned KYC on kyc_url
+- Direct payment to issuer designated account (UPI, IMPS, Net Banking)
+- VKYC after payment with SLA polling and refund path
+- Post-booking status, premature withdrawal, servicing (Form 121, certificates)
+- IGM grievance (issue / on_issue)
+- Individual resident investors; SCB, SFB, NBFC-D issuers
+- 16 Beckn actions, 7 flows, 23 reference payloads, 27 error codes (823xxx)
+
+Artifacts:
+- PROTOCOL.md — end-to-end specification guide for ONDC submission
+- api/components/ — canonical machine-readable spec
+- index.json — root manifest
+
+Publisher: Multiplus Finserv (TSP) | BRD v1.0 (06 Jul 2026)
